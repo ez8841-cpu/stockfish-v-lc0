@@ -1,0 +1,3 @@
+Only Stockfish wrong: 4
+Only Leela wrong:     41
+Exact two-sided McNemar p-value: 9.334883088740753e-09

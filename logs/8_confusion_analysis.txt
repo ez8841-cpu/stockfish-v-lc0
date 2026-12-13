@@ -1,0 +1,96 @@
+Loaded 22000 positions from results/scored_eval.csv
+
+True class counts: {'win': 8079, 'draw': 4988, 'loss': 8933}
+
+Stockfish confusion matrix (rows = truth, columns = prediction)
+sf_pred    win  draw  loss
+tb_class                  
+win       8063    16     0
+draw        63  4885    40
+loss         0    11  8922
+  row sums match true class counts: True
+  accuracy by true class: {'win': np.float64(0.998), 'draw': np.float64(0.9794), 'loss': np.float64(0.9988)}
+  overall accuracy: 0.9941
+
+Leela confusion matrix (rows = truth, columns = prediction)
+lc0_pred   win  draw  loss
+tb_class                  
+win       8069    10     0
+draw         2  4983     3
+loss         0     9  8924
+  row sums match true class counts: True
+  accuracy by true class: {'win': np.float64(0.9988), 'draw': np.float64(0.999), 'loss': np.float64(0.999)}
+  overall accuracy: 0.9989
+
+=== Error summary ===
+engine            Stockfish  Leela
+total_errors            130     24
+draw_called_win          63      2
+draw_called_loss         40      3
+too_decisive            103      5
+win_called_draw          16     10
+loss_called_draw         11      9
+too_drawish              27     19
+win_loss_swaps            0      0
+
+=== Stockfish: too_decisive (103 errors) ===
+configs with at least one: 13 of 110
+share of these errors in the top 5 configs: 83.5%
+config
+KBBvKP    43
+KBBvKN    14
+KBBvKR    12
+KBBPvK     9
+KBBvKQ     8
+KBBBvK     7
+KBPvKP     2
+KRBBvK     2
+KNNvKQ     2
+KQBBvK     1
+
+=== Stockfish: too_drawish (27 errors) ===
+configs with at least one: 4 of 110
+share of these errors in the top 5 configs: 100.0%
+config
+KBBvKN    13
+KNNvKP     9
+KBNvKN     4
+KBBvKQ     1
+KBBBvK     0
+KQRBvK     0
+KRBNvK     0
+KRBBvK     0
+KQRvKR     0
+KQRvKQ     0
+
+=== Leela: too_decisive (5 errors) ===
+configs with at least one: 5 of 110
+share of these errors in the top 5 configs: 100.0%
+config
+KBPvKN    1
+KQPvKQ    1
+KBBvKN    1
+KRPvKQ    1
+KRNvKQ    1
+KBBBvK    0
+KRBBvK    0
+KQRvKR    0
+KQRvKQ    0
+KQRvKP    0
+
+=== Leela: too_drawish (19 errors) ===
+configs with at least one: 10 of 110
+share of these errors in the top 5 configs: 73.7%
+config
+KBBvKN    5
+KBBvKQ    3
+KQNvKQ    2
+KBNvKN    2
+KNNvKP    2
+KBNvKQ    1
+KRPvKN    1
+KBPvKN    1
+KNPvKR    1
+KQRvKQ    1
+
+Saved confusion_by_config.csv
