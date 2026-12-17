@@ -17,3 +17,5 @@ Analysis metrics:
 - Move Accuracy: Considering top min(3,n) moves, where n is the number of optimal moves given in the tablebase. Engine is correct if all of those top moves of interest are in the set of tablebase optimal moves.
 - WDL Probability Score: Again considering top min(3,n) moves. Take the WDL probability component corresponding to the true tablebase result (0/994/6 prediction for a draw earns score 0.994), averaged over all such moves. Averages then taken over all positions, WDL states, and configurations.
 - WDL Classification Score: Looking only at the top move, considering whether the WDL state with the highest weight is the true tablebase prediction. Averages then taken over all positions, WDL states, and configurations.
+
+Work affiliated with Princeton University Writing Seminar
